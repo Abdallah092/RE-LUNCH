@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="RE-LUNCH, votre restaurant à Nkozoa, entrée Champs de Tir. Découvrez notre menu et commandez vos plats préférés.">
+
+    <title>RE-LUNCH | Votre faim mérite mieux !</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- En-tête du site -->
+    <header>
+        <a href="#" class="logo">RE-<span>LUNCH</span></a>
+
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#menu">Notre menu</a>
+            <a href="#restaurant">Le restaurant</a>
+            <a href="#avis">Avis clients</a>
+        </nav>
+
+        <a href="#menu" class="bouton-commande">
+            Commander
+        </a>
+    </header>
+
+    <!-- Page d'accueil -->
+    <main>
+
+        <section class="accueil" id="accueil">
+
+            <div class="accueil-contenu">
+
+                <p class="petit-titre">
+                    BIENVENUE CHEZ RE-LUNCH
+                </p>
+
+                <h1>
+                    Votre faim<br>
+                    <span>mérite mieux !</span>
+                </h1>
+
+                <p class="description">
+                    Des plats savoureux, des grillades généreuses
+                    et des shawarmas préparés pour vous faire plaisir.
+                </p>
+
+                <div class="accueil-boutons">
+                    <a href="#menu" class="bouton-principal">
+                        Découvrir le menu
+                    </a>
+
+                    <a href="#restaurant" class="bouton-secondaire">
+                        Découvrir le restaurant
+                    </a>
+                </div>
+
+                <p class="localisation">
+                    📍 Nkozoa, entrée Champs de Tir
+                </p>
+
+            </div>
+
+            <div class="accueil-image">
+                <img
+                    src="images/restaurant.jpg"
+                    alt="Intérieur du restaurant RE-LUNCH"
+                >
+            </div>
+
+        </section>
+
+        <!-- Présentation du restaurant -->
+        <section class="presentation" id="restaurant">
+
+            <p class="petit-titre">NOTRE UNIVERS</p>
+
+            <h2>Bienvenue dans notre restaurant</h2>
+
+            <p>
+                RE-LUNCH vous accueille dans un cadre agréable
+                pour savourer vos plats préférés.
+                Retrouvez-nous à Nkozoa, entrée Champs de Tir.
+            </p>
+
+        </section>
+
+        <!-- Menu -->
+        <section class="menu" id="menu">
+
+            <p class="petit-titre">NOS SPÉCIALITÉS</p>
+
+            <h2>Qu'avez-vous envie de manger ?</h2>
+
+            <p class="texte-menu">
+                Découvrez nos plats et choisissez vos préférés.
+            </p>
+
+            <div class="liste-plats" id="liste-plats">
+                <!-- Les plats seront ajoutés avec JavaScript. -->
+            </div>
+
+        </section>
+
+        <!-- Panier -->
+        <section class="panier" id="panier">
+
+            <h2>Votre panier 🛒</h2>
+
+            <div id="contenu-panier">
+                Votre panier est vide pour le moment.
+            </div>
+
+            <p>
+                Total :
+                <strong id="total-panier">0 FCFA</strong>
+            </p>
+
+            <button id="bouton-commander">
+                Confirmer ma commande
+            </button>
+
+        </section>
+
+        <!-- Avis clients -->
+        <section class="avis" id="avis">
+
+            <p class="petit-titre">VOTRE AVIS COMPTE</p>
+
+            <h2>Parlez-nous de votre expérience</h2>
+
+            <p>
+                Aidez-nous à améliorer votre expérience chez RE-LUNCH.
+            </p>
+
+            <form id="formulaire-avis">
+
+                <label for="nom-client">Votre prénom</label>
+
+                <input
+                    type="text"
+                    id="nom-client"
+                    placeholder="Entrez votre prénom"
+                    required
+                >
+
+                <label for="note-client">Votre note</label>
+
+                <select id="note-client" required>
+                    <option value="">Choisissez une note</option>
+                    <option value="5">★★★★★ Excellent</option>
+                    <option value="4">★★★★ Très bien</option>
+                    <option value="3">★★★ Bien</option>
+                    <option value="2">★★ Moyen</option>
+                    <option value="1">★ À améliorer</option>
+                </select>
+
+                <label for="commentaire-client">Votre commentaire</label>
+
+                <textarea
+                    id="commentaire-client"
+                    placeholder="Que pensez-vous de nos plats ?"
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    Envoyer mon avis
+                </button>
+
+            </form>
+
+            <div id="liste-avis"></div>
+
+        </section>
+
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+
+        <a href="#accueil" class="logo">RE-<span>LUNCH</span></a>
+
+        <p>Votre faim mérite mieux !</p>
+
+        <p>
+            📍 Nkozoa, entrée Champs de Tir
+        </p>
+
+        <p>&copy; 2026 RE-LUNCH. Tous droits réservés.</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
